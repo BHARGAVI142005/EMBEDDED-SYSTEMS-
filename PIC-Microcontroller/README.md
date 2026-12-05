@@ -2,12 +2,28 @@
 
 ### 📌 EMBEDDED SYSTEMS | PIC16F877A
 
-**PIC16F877A** - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
+PIC16F877A - 8-bit, 40-pin | **Tools:** MPLAB X IDE + XC8 + Proteus 8
 
----
+## ▶️ How To Run
+
+| Step | Action |
+| :---: | :--- |
+| 1 | Open `.c` in **MPLAB X IDE** |
+| 2 | Select Device: **PIC16F877A** |
+| 3 | Build with **XC8** - Creates `.hex` |
+| 4 | Open **Proteus** - Load `.hex` in PIC |
+| 5 | Run Simulation - See LED Output |
+
+## 💡 GPIO - LED Projects
+| No | Project | Code | Output |
+| :---: | :--- | :---: | :---: |
+| 1 | **ON / OFF** | [ONOFF](./GPIO-LED-Projects/LED_ONOFF.c) | <img src="./GPIO-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ON%20AND%20OFF%20PATTERN.png" width="100"> |
+| 2 | **One By One** | [ONEBYONE](./GPIO-LED-Projects/LED_ONEBYONE_.c) | <img src="./GPIO-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ONE%20BY%20ONE%20PATTERN.png" width="100"> |
+| 3 | **Pattern** | [PATTERN](./GPIO-LED-Projects/LED_PATTERN_.c) | <img src="./GPIO-LED-Projects/OUTPUT-screenshots/ LED%20GLOWING%20INWARD%20TO%20OUTWARD%20PATTERN.png" width="100"> |
+| 4 | **Reverse** | [REVERSE](./GPIO-LED-Projects/LED_REVERSE_.c) | <img src="./GPIO-LED-Projects/OUTPUT-screenshots/ LED%20GLOWING%20REVERSE%20PATTERN.png" width="100"> |
+| 5 | **Odd / Even** | [ODDEVEN](./GPIO-LED-Projects/LED_ODDEVEN_.c) | <img src="./GPIO-LED-Projects/OUTPUT-screenshots/LED%20GLOWING%20ODD%20AND%20EVEN%20PATTERN.png" width="100"> |
 
 ### 1. 💡 LED SWITCH Projects
-
 | No | Project | Code | Output |
 | :---: | :--- | :---: | :---: |
 | 1 | **ON / OFF** | [ONOFF](./LED-SWITCH-Projects/LEDWSWITCH_ONOFF_.c) | <img src="./LED-SWITCH-Projects/OUTPUT-screenshort/SWITCH_ONOFF.png" width="100"> |
